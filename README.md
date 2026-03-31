@@ -1,13 +1,6 @@
 # Multi-Camera Face Tracker System 🚀
 
 
-![Python](https://img.shields.io/badge/python-3.8%2B-blue)
-![PyQt5](https://img.shields.io/badge/GUI-PyQt5-green)
-![InsightFace](https://img.shields.io/badge/ML-InsightFace-orange)
-![OpenCV](https://img.shields.io/badge/Vision-OpenCV-red)
-![Telegram](https://img.shields.io/badge/Alerts-Telegram-blue)
-
-
 A robust real-time face tracking system with multi-camera support, facial recognition, age & gender detection, and intelligent alerting capabilities including Telegram notifications.
 
 ## 🌟 Key Features
